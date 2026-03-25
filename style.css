@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+  }
+  
+  /* NAVBAR */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+  }
+  
+  .navbar a {
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+  }
+  
+  /* HERO */
+  .hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+  
+  .hero-content {
+    text-align: center;
+    z-index: 2;
+  }
+  
+  .hero h1 {
+    font-size: 50px;
+  }
+  
+  .hero-bg {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, #4CAF50, transparent);
+    filter: blur(100px);
+    animation: move 6s infinite alternate;
+  }
+  
+  @keyframes move {
+    from { transform: translate(-100px, -100px); }
+    to { transform: translate(100px, 100px); }
+  }
+  
+  /* FEATURES */
+  .features {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px;
+  }
+  
+  /* GLASS EFFECT */
+  .glass {
+    backdrop-filter: blur(15px);
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    padding: 20px;
+    width: 250px;
+    transition: 0.3s;
+  }
+  
+  .glass:hover {
+    transform: translateY(-10px);
+  }
+  
+  /* INPUT */
+  input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+  }
+  
+  /* BUTTON */
+  button {
+    background: linear-gradient(135deg, #4CAF50, #00c853);
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+  }
+  
+  /* DASHBOARD */
+  .dashboard {
+    padding: 60px;
+    text-align: center;
+  }
+  
+  .dash-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  /* GLOW CARDS */
+  .glow {
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(76,175,80,0.5);
+    transition: 0.3s;
+  }
+  
+  .glow:hover {
+    transform: scale(1.1);
+  }
+  
+  /* FOOTER */
+  footer {
+    text-align: center;
+    padding: 20px;
+    opacity: 0.7;
+  }

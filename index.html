@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OmniFarm AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <h2 class="logo">🌱 OmniFarm AI</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#features">Features</a>
+    <a href="#dashboard">Dashboard</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>AI-Powered Smart Farming</h1>
+    <p>Increase yield, reduce losses, and automate decisions using AI</p>
+    <button onclick="scrollToSection()">Get Started</button>
+  </div>
+
+  <div class="hero-bg"></div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+
+  <div class="card glass">
+    <h3>🌾 Crop AI</h3>
+    <input id="rain" placeholder="Rainfall">
+    <input id="temp" placeholder="Temperature">
+    <button onclick="predictCrop()">Predict</button>
+    <p id="cropResult"></p>
+  </div>
+
+  <div class="card glass">
+    <h3>🌿 Disease AI</h3>
+    <input id="leaf" placeholder="yellow / spots">
+    <button onclick="detectDisease()">Check</button>
+    <p id="diseaseResult"></p>
+  </div>
+
+  <div class="card glass">
+    <h3>💧 Irrigation AI</h3>
+    <input id="moist" placeholder="Moisture">
+    <button onclick="checkWater()">Check</button>
+    <p id="waterResult"></p>
+  </div>
+
+</section>
+
+<!-- DASHBOARD -->
+<section class="dashboard" id="dashboard">
+
+  <h2>Live Smart Dashboard</h2>
+
+  <div class="dash-grid">
+
+    <div class="dash-card glow">
+      <h3>🌾 Crop</h3>
+      <p id="dashCrop">-</p>
+    </div>
+
+    <div class="dash-card glow">
+      <h3>🌿 Disease</h3>
+      <p id="dashDisease">-</p>
+    </div>
+
+    <div class="dash-card glow">
+      <h3>💧 Water</h3>
+      <p id="dashWater">-</p>
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 OmniFarm AI</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
